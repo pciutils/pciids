@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.11.27
-#	Date:    2026-11-27 03:15:02
+#	Version: 2026.11.30
+#	Date:    2026-11-30 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -4602,11 +4602,15 @@
 	9918  Trinity [Radeon HD 7600G]
 	9919  Trinity [Radeon HD 7500G]
 	991e  Bishop [Xbox One S APU]
-	9920  Liverpool [Starsha]
+# Starsha is the VBIOS image name, not the chip. Bracket should hold the product name.
+	9920  Liverpool [PlayStation 4]
 	9921  Liverpool HDMI/DP Audio Controller
-	9922  Liverpool+ [Starsha]
-	9923  Liverpool2 [Starsha2]
-	9924  Gladius [Roma]
+# PlayStation 4 (CUH-12xx) APU GPU, Belize southbridge. CPUID 0x710f31. VBIOS ThPStarsha.b.
+	9922  Liverpool+ [PlayStation 4]
+# PlayStation 4 Slim APU GPU, Belize or Baikal southbridge. CPUID 0x710fa0/0x710fc0/0x710f81. VBIOS KgStarsha2.b.
+	9923  Liverpool2 [PlayStation 4 Slim]
+# PlayStation 4 Pro APU GPU. CPUID 0x740f11/0x740f12. VBIOS GLRoma.bin (ATOM 113-Roma-012).
+	9924  Gladius [PlayStation 4 Pro]
 	9925  Kingston/Clayton/Jupiter/Gladius/Montego HDMI Controller
 	9926  Jupiter
 	9990  Trinity 2 [Radeon HD 7520G]
@@ -14343,6 +14347,7 @@
 		17aa 4923  IdeaPad Slim 5 16AGP11
 	892d  RTL8922DE-VS 802.11be PCIe Wireless Network Adapter
 	895d  RTL8922DE-VV 802.11be PCIe Wireless Network Adapter
+	9100  RTL9100 SATA Controller
 	a85a  RTL8852AE WiFi 6 802.11ax PCIe Adapter
 	b520  RTL8852BE-VT PCIe 802.11ax Wireless Network Controller
 	b723  RTL8723BE PCIe Wireless Network Adapter
@@ -26561,6 +26566,8 @@
 		1af4 1100  QEMU
 	1069  Virtio 1.0 GPIO
 		1af4 1100  QEMU
+# Non-standard virtio device type 63 (virtio-wl), implemented by crosvm (ChromeOS VMM)
+	107f  Virtio wayland
 	1110  QEMU Inter-VM shared memory device
 		1af4 1100  QEMU
 1af5  Netezza Corp.
