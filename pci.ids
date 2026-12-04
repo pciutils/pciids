@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.03
-#	Date:    2026-12-03 03:15:02
+#	Version: 2026.12.04
+#	Date:    2026-12-04 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -29690,7 +29690,7 @@
 		1ee1 000a  Airglow A430 NVMe SSD U.2 3.2TB
 		1ee1 000b  Airglow A430 NVMe SSD U.2 4.8TB
 		1ee1 0012  Airglow Z400 NVMe ZNS SSD U.2 5.76TB
-1ee4  PETAIO INC
+1ee4  PetaIO INC
 	1180  PETA8118 NVMe SSD Series
 		1ee4 0015  NVMe SSD U.2 1.92TB (P8118E)
 		1ee4 0016  NVMe SSD U.2 3.84TB (P8118E)
@@ -29963,8 +29963,7 @@
 		1ee4 1825  NVMe SSD M.2 1.6TB (P8118H4)
 		1ee4 1826  NVMe SSD M.2 3.2TB (P8118H4)
 		1ee4 1827  NVMe SSD M.2 6.4TB (P8118H4)
-# Gen5
-	2180  PETAIO P8218 NVMe U2 Series
+	2180  PetaIO P8218 NVMe U2 Series
 		1ee4 0416  NVMe SSD U.2 3.84TB (P8218Z3)
 		1ee4 0417  NVMe SSD U.2 7.68TB (P8218Z3)
 		1ee4 0418  NVMe SSD U.2 15.36TB (P8218Z3)
