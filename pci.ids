@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.04
-#	Date:    2026-12-04 03:15:02
+#	Version: 2026.12.06
+#	Date:    2026-12-06 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -4256,6 +4256,7 @@
 	74b9  Aqua Vanjaram [Instinct MI325X VF]
 	74bd  Aqua Vanjaram [Instinct MI300X HF]
 	7550  Navi 48 [Radeon RX 9070/9070 XT/9070 GRE]
+		1043 061a  Prime Radeon RX 9070 XT OC Edition
 		1458 2437  Navi 48 XTX [Radeon RX 9070 XT Gaming OC ICE 16G]
 		148c 2435  Radeon RX 9070 XT 16GB
 		1849 5403  Navi 48 XTX [Steel Legend Radeon RX 9070 XT]
@@ -28195,6 +28196,22 @@
 		1d78 7204  Aliflash V2 U.2 15mm 3.84TB NVMe SSD
 		1d78 7208  Aliflash V2 U.2 15mm 7.68TB NVMe SSD
 	1516  DERA D8436/D8456 NVMe SSD
+		1d78 8140  D8436 U.2 15mm 3.84TB TLC NVMe SSD
+		1d78 8141  D8456 U.2 15mm 3.2TB TLC NVMe SSD
+		1d78 8142  D8436 U.2 15mm 7.68TB TLC NVMe SSD
+		1d78 8143  D8456 U.2 15mm 6.4TB TLC NVMe SSD
+		1d78 8144  D8436 U.2 15mm 15.36TB TLC NVMe SSD
+		1d78 8145  D8456 U.2 15mm 12.8TB TLC NVMe SSD
+		1d78 8146  D8433 U.2 15mm 15.36TB QLC NVMe SSD
+		1d78 8148  D8433 U.2 15mm 30.72TB QLC NVMe SSD
+		1d78 814a  D8433 U.2 15mm 61.44TB QLC NVMe SSD
+		1d78 814c  D8433 U.2 15mm 122.88TB QLC NVMe SSD
+		1d78 8150  D8436 U.2 15mm 3.84TB TLC NVMe SSD
+		1d78 8151  D8456 U.2 15mm 3.2TB TLC NVMe SSD
+		1d78 8152  D8436 U.2 15mm 7.68TB TLC NVMe SSD
+		1d78 8153  D8456 U.2 15mm 6.4TB TLC NVMe SSD
+		1d78 8154  D8436 U.2 15mm 15.36TB TLC NVMe SSD
+		1d78 8155  D8456 U.2 15mm 12.8TB TLC NVMe SSD
 1d79  Transcend Information, Inc.
 	2262  NVMe PCIe SSD 220S/MTE662T2
 	2263  NVMe PCIe SSD 110S/112S/120S/MTE300S/MTE400S/MTE652T2 (DRAM-less)
@@ -28734,13 +28751,13 @@
 		1dee 0003  NVMe SSD SP51Y 12.8TB 2.5"U.2
 		1dee 0011  NVMe SSD SP50Y 3.84TB 2.5"U.2
 		1dee 0012  NVMe SSD SP50Y 7.68TB 2.5"U.2
-		1dee 0013  NVMe SSD SP50Y 15.36B 2.5"U.2
+		1dee 0013  NVMe SSD SP50Y 15.36TB 2.5"U.2
 		1dee 0101  NVMe SSD SP518 3.2TB 2.5"U.2
 		1dee 0102  NVMe SSD SP518 6.4TB 2.5"U.2
 		1dee 0103  NVMe SSD SP518 12.8TB 2.5"U.2
 		1dee 0111  NVMe SSD SP508 3.84TB 2.5"U.2
 		1dee 0112  NVMe SSD SP508 7.68TB 2.5"U.2
-		1dee 0113  NVMe SSD SP508 15.36B 2.5"U.2
+		1dee 0113  NVMe SSD SP508 15.36TB 2.5"U.2
 		1dee 0201  NVMe SSD SP5000 30.72TB 2.5"U.2
 		1dee 0202  NVMe SSD SP5000 61.44TB 2.5"U.2
 		1dee 1201  NVMe SSD SP5001 30.72TB 2.5"U.2
@@ -38252,47 +38269,50 @@
 		8086 4210  Dual Band Wireless-AC 3165
 	3184  GeminiLake [UHD Graphics 605]
 	3185  GeminiLake [UHD Graphics 600]
-	318c  Celeron/Pentium Silver Processor Dynamic Platform and Thermal Framework Processor Participant
+	318c  Pentium Silver/Celeron Processors DPTF
 	318e  Celeron/Pentium Silver Processor NorthPeak
-	3190  Celeron/Pentium Silver Processor Gaussian Mixture Model
-	3192  Gemini Lake P2SB
-	3196  Unknown P2SB serial controller
-	3197  Celeron/Pentium Silver Processor PCI-default ISA-bridge
-	3198  Celeron/Pentium Silver Processor High Definition Audio
+	3190  Pentium Silver/Celeron Processors GNA
+	3192  Pentium Silver/Celeron Processors P2SB
+	3194  Pentium Silver/Celeron Processors PMC
+	3196  Pentium Silver/Celeron Processors Fast SPI
+	3197  Pentium Silver/Celeron Processors eSPI
+	3198  Pentium Silver/Celeron Processors HD Audio
 		17aa 380b  V130-15IGM Laptop (Lenovo) - Type 81HL
 	319a  Celeron/Pentium Silver Processor Trusted Execution Engine Interface
-	31a2  Celeron/Pentium Silver Processor Integrated Sensor Solution
-	31a8  Celeron/Pentium Silver Processor USB 3.0 xHCI Controller
+	31a2  Pentium Silver/Celeron Processors ISH
+	31a8  Pentium Silver/Celeron Processors USB xHCI
 		1849 31a8  Celeron/Pentium Silver Processor USB 3.0 xHCI Controller
-	31ac  Celeron/Pentium Silver Processor I2C 0
-	31ae  Celeron/Pentium Silver Processor I2C 1
-	31b0  Celeron/Pentium Silver Processor I2C 2
-	31b2  Celeron/Pentium Silver Processor I2C 3
-	31b4  Celeron/Pentium Silver Processor I2C 4
-	31b6  Celeron/Pentium Silver Processor I2C 5
-	31b8  Celeron/Pentium Silver Processor I2C 6
-	31ba  Celeron/Pentium Silver Processor I2C 7
-	31bc  Celeron/Pentium Silver Processor Serial IO UART Host Controller
+	31aa  Pentium Silver/Celeron Processors USB xDCI
+	31ac  Pentium Silver/Celeron Processors I2C #0
+	31ae  Pentium Silver/Celeron Processors I2C #1
+	31b0  Pentium Silver/Celeron Processors I2C #2
+	31b2  Pentium Silver/Celeron Processors I2C #3
+	31b4  Pentium Silver/Celeron Processors I2C #4
+	31b6  Pentium Silver/Celeron Processors I2C #5
+	31b8  Pentium Silver/Celeron Processors I2C #6
+	31ba  Pentium Silver/Celeron Processors I2C #7
+	31bc  Pentium Silver/Celeron Processors UART #0
 	31be  Celeron/Pentium Silver Processor Serial IO UART Host Controller
-	31c0  Celeron/Pentium Silver Processor Serial IO UART Host Controller
-	31c2  Celeron/Pentium Silver Processor Serial IO SPI Host Controller
+	31c0  Pentium Silver/Celeron Processors UART #2
+	31c2  Pentium Silver/Celeron Processors SPI #0
 	31c4  Celeron/Pentium Silver Processor Serial IO SPI Host Controller
 	31c6  Celeron/Pentium Silver Processor Serial IO SPI Host Controller
-	31cc  Celeron/Pentium Silver Processor SDA Standard Compliant SD Host Controller
-	31d4  Celeron/Pentium Silver Processor Gaussian Mixture Model
-	31d6  Gemini Lake PCI Express Root Port
-	31d7  Gemini Lake PCI Express Root Port
-	31d8  Gemini Lake PCI Express Root Port
-	31d9  Gemini Lake PCI Express Root Port
-	31da  Gemini Lake PCI Express Root Port
-	31db  Gemini Lake PCI Express Root Port
-	31dc  Gemini Lake PCH CNVi WiFi
+	31cc  Pentium Silver/Celeron Processors eMMC
+	31d4  Pentium Silver/Celeron Processors SMBus
+	31d6  Pentium Silver/Celeron Processors PCIe Root Port
+	31d7  Pentium Silver/Celeron Processors PCIe Root Port
+	31d8  Pentium Silver/Celeron Processors PCIe Root Port
+	31d9  Pentium Silver/Celeron Processors PCIe Root Port
+	31da  Pentium Silver/Celeron Processors PCIe Root Port
+	31db  Pentium Silver/Celeron Processors PCIe Root Port
+	31dc  Pentium Silver/Celeron Processors CNVi Wi-Fi/Bluetooth
 		1a56 1552  Killer(R) Wireless-AC 1550i Wireless Network Adapter (9560NGW)
 		8086 0034  Wireless-AC 9560
-	31e3  Celeron/Pentium Silver Processor SATA Controller
-	31e8  Celeron/Pentium Silver Processor LPC Controller
+	31e3  Pentium Silver/Celeron Processors SATA
+	31e8  Pentium Silver/Celeron Processors LPC
+	31ec  Pentium Silver/Celeron Processors Shared SRAM
 	31ee  Celeron/Pentium Silver Processor Serial IO UART Host Controller
-	31f0  Gemini Lake Host Bridge
+	31f0  Pentium Silver/Celeron Processors Host Bridge/DRAM Controller
 	3200  GD31244 PCI-X SATA HBA
 		1775 c200  C2K onboard SATA host bus adapter
 	3240  Xeon 6900 6700 6500 Series with P-Cores Processors UPI Misc
