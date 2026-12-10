@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.09
-#	Date:    2026-12-09 03:15:02
+#	Version: 2026.12.10
+#	Date:    2026-12-10 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -27691,6 +27691,12 @@
 		1cc4 7123  NVMe SSD UH713a U.2 3.84TB
 		1cc4 7124  NVMe SSD UH713a U.2 7.68TB
 		1cc4 7125  NVMe SSD UH713a U.2 15.36TB
+		1cc4 7412  NVMe SSD UH733a E1.S 1.6TB
+		1cc4 7413  NVMe SSD UH733a E1.S 3.2TB
+		1cc4 7414  NVMe SSD UH733a E1.S 6.4TB
+		1cc4 7422  NVMe SSD UH713a E1.S 1.92TB
+		1cc4 7423  NVMe SSD UH713a E1.S 3.84TB
+		1cc4 7424  NVMe SSD UH713a E1.S 7.68TB
 	8030  NVMe SSD Controller UH8X2X/UH7X2X series
 		1cc4 1122  NVMe SSD UH812a U.2 1.92TB
 		1cc4 1123  NVMe SSD UH812a U.2 3.84TB
@@ -29560,6 +29566,7 @@
 	2a26  Cloud Intelligent Inference Controller
 	2a30  Cloud Video Transcode Controller
 	2a32  Cloud Storage Accelerator‌
+	2a36  Cloud Intelligent Inference Controller
 1ea7  Intelliprop, Inc
 	223a  Typhon+ PCIe to Gen-Z Bridge
 	224a  IPA-PE224A CXL to Gen-Z Bridge [Sphinx]
