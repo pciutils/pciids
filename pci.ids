@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.10
-#	Date:    2026-12-10 03:15:02
+#	Version: 2026.12.11
+#	Date:    2026-12-11 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -30036,7 +30036,7 @@
 		3e08 0004  XDX150 4GB
 	1350  XDX151S
 	1360  XDX151T
-	13c0  XDX160T
+	13c0  XDX160A/160B
 		0000 0001  XDX160B 8GB
 		0000 0002  XDX160B 4GB
 	13d0  XDX160S
@@ -30046,7 +30046,7 @@
 	1504  XDX X1800
 	1510  XDX180S
 	15a0  XDX190
-	15a3  XDX R1900
+	15a3  R1900/R1900E
 		1eed 0000  R1900 16GB
 		1eed 0001  R1900E 16GB
 	15a4  XDX X1900
@@ -30057,14 +30057,14 @@
 	1820  XDX TJ02 Audio
 	1830  XDX TJ03 Audio
 	2100  XDX290
-	2105  XDX TianJun-3 Series
+	2105  R2700E
 		1eed 0012  R2700E 8GB
-	2107  XDX TianJun-3 Series
+	2107  R2900E/X2900S/X2900SE
 		1eed 0002  R2900E 8GB
 		1eed 0003  R2900E 16GB
 		1eed 0101  X2900S 32GB
 		1eed 0102  X2900SE 32GB
-	2127  XDX TianJun-3 Series
+	2127  XDX260
 		1eed 0001  XDX260 8GB
 1ef6  GrAI Matter Labs
 1ef7  Shenzhen Gunnir Technology Development Co., Ltd
