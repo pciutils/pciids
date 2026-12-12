@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.11
-#	Date:    2026-12-11 03:15:02
+#	Version: 2026.12.12
+#	Date:    2026-12-12 03:15:03
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -13817,6 +13817,7 @@
 	2c38  GB203GLM [RTX PRO 5000 Blackwell Generation Laptop GPU]
 	2c39  GB203GLM [RTX PRO 4000 Blackwell Generation Laptop GPU]
 	2c3a  GB203GL [RTX PRO 4500 Blackwell Server Edition]
+	2c3b  GB203GL [GB203 980]
 	2c58  GB203M / GN22-X11 [GeForce RTX 5090 Max-Q / Mobile]
 	2c59  GB203M / GN22-X9 [GeForce RTX 5080 Max-Q / Mobile]
 	2c77  GB203GLM [RTX PRO 5000 Blackwell Embedded GPU]
@@ -13862,8 +13863,8 @@
 	3021  GR100 [PCIe Faber]
 	3040  GR100 [Reserved Dev ID B]
 	3041  GR100 [VR NVL72 / NVL4]
-	307e  GR100
-	307f  GR100
+	307e  GR100 [VR NVL72 ES]
+	307f  GR100 [VR NVL TS2B]
 	3080  GR102 [Reserved Dev ID A]
 	30c0  GR102 [Reserved Dev ID B]
 	30ff  GR102
@@ -30786,16 +30787,16 @@
 	7000  Netforward PolarBear Ethernet Switch ASIC
 		2036 7060  Netforward NF7060 Datacenter Ethernet Switch ASIC
 		2036 7061  Netforward NF7061 Datacenter Ethernet Switch ASIC
-	8000  NP36xxx PCIe Gen 6 Switch
-		2036 0104  NP36104 PCIe Gen 6 26 port/104 lane Switch Upstream/Downstream Port
-		2036 0144  NP36144 PCIe Gen 6 36 port/144 lane Switch Upstream/Downstream Port
-		2036 1000  NP36000 PCIe Gen 6 Virtual Upstream/Downstream Port
-		2036 1001  NP36000 Virtual PCIe MGR 1.x Endpoint
-		2036 1002  NP36000 Virtual PCIe DMA 1.x Endpoint
-		2036 1003  NP36000 Virtual PCIe NTB 1.x Endpoint
-		2036 1004  NP36000 Virtual PCIe Placeholder 1.x Endpoint
-		2036 1005  NP36000 Virtual PCIe C2PMem 1.x Endpoint
-		2036 1006  NP36000 Virtual PCIe Pktgen 1.x Endpoint
+	8000  NFP963xxx PCIe Gen 6 Switch
+		2036 0104  NFP963104AC PCIe Gen 6 26 port/104 lane Switch Upstream/Downstream Port
+		2036 0144  NFP963144AC PCIe Gen 6 36 port/144 lane Switch Upstream/Downstream Port
+		2036 1000  NFP963000 PCIe Gen 6 Virtual Upstream/Downstream Port
+		2036 1001  NFP963000 Virtual PCIe MGR 1.x Endpoint
+		2036 1002  NFP963000 Virtual PCIe DMA 1.x Endpoint
+		2036 1003  NFP963000 Virtual PCIe NTB 1.x Endpoint
+		2036 1004  NFP963000 Virtual PCIe Placeholder 1.x Endpoint
+		2036 1005  NFP963000 Virtual PCIe C2PMem 1.x Endpoint
+		2036 1006  NFP963000 Virtual PCIe Pktgen 1.x Endpoint
 203b  XTX Markets Technologies Ltd.
 # Vendor ID 2042 assigned by PCI-SIG
 2042  Xi'an UniIC Semiconductors Co., Ltd
