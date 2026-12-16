@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.14
-#	Date:    2026-12-14 03:15:04
+#	Version: 2026.12.16
+#	Date:    2026-12-16 03:15:01
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -202,6 +202,7 @@
 		025e 0019  NVMe DC SSD E3.S-1T 7.5mm [D7-PS1010]
 		025e 0108  NVMe DC SSD U.2-SFF 15mm [D7-PS1030]
 		025e 0119  NVMe DC SSD E3.S-1T 7.5mm [D7-PS1030]
+		025e 1025  NVMe DC SSD U.2-SFF 15mm [D7-P7510]
 		108e 48a0  NVMe DC SSD U.2-SFF 15mm 3.84TB [D7-PS1010 Custom]
 		108e 48a1  NVMe DC SSD U.2-SFF 15mm 7.68TB [D7-PS1010 Custom]
 		108e 48a2  NVMe DC SSD U.2-SFF 15mm 15.36TB [D7-PS1010 Custom]
@@ -24702,6 +24703,8 @@
 		1761 33f1  50-297A-031
 		1761 33fa  50-297A-033
 		1761 33ff  40-220A-201-S1
+		1761 340b  50-297A-150
+		1761 340c  50-297A-020
 		1761 3714  42-297A-050
 1771  InnoVISION Multimedia Ltd.
 1775  General Electric
