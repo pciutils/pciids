@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.17
-#	Date:    2026-12-17 03:15:02
+#	Version: 2026.12.18
+#	Date:    2026-12-18 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -26808,6 +26808,8 @@
 		1d49 0307  ThinkSystem 7mm NVMe 2-Bay Rear RAID Enablement Kit
 		207d 0800  TrustRAID B310n
 		4c52 9541  LRNV9541 2-port M.2 NVMe Raid Adapter
+# Adding new device id for BOSS-N2 controller.
+	2501  BOSS-N2
 	2b42  88W8997 2.4/5 GHz Dual-Band 2x2 Wi-Fi® 5 (802.11ac) + Bluetooth® 5.3 Solution
 	2b43  NXP 88W9098 Wi-Fi 6 (ax) MAC #1
 	2b44  NXP 88W9098 Wi-Fi 6 (ax) MAC #2
@@ -40073,6 +40075,7 @@
 	674e  CRI
 	674f  CRI
 	6750  CRI
+	6751  CRI
 	6e23  Nova Lake PCH-S SMbus Controller
 	6e24  Nova Lake PCH-S SPI Controller
 	6e27  Nova Lake PCH-S Shared SRAM
