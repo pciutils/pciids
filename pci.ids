@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.18
-#	Date:    2026-12-18 03:15:02
+#	Version: 2026.12.19
+#	Date:    2026-12-19 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -1448,6 +1448,7 @@
 	1901  HawkPoint2 [Radeon 740M Graphics]
 	1902  Krackan2 [Radeon 820M / 840M Graphics]
 		17aa 3828  IdeaPad Slim 5 16AGP11
+	190b  Medusa Point [Radeon 940M / 960M Graphics]
 	3150  RV380/M24 [Mobility Radeon X600]
 		103c 0934  nx8220
 	3151  RV380 GL [FireMV 2400]
