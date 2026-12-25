@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.24
-#	Date:    2026-12-24 03:15:02
+#	Version: 2026.12.25
+#	Date:    2026-12-25 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -203,6 +203,13 @@
 		025e 0108  NVMe DC SSD U.2-SFF 15mm [D7-PS1030]
 		025e 0119  NVMe DC SSD E3.S-1T 7.5mm [D7-PS1030]
 		025e 1025  NVMe DC SSD U.2-SFF 15mm [D7-P7510]
+		025e 1029  NVMe DC SSD E1.S 9.5mm [D7-P7510] [1.92TB]
+		025e 1045  NVMe DC SSD U.2-SFF 15mm [D7-P7510] [3.84TB]
+		025e 1049  NVMe DC SSD E1.S 9.5mm [D7-P7510] [3.84TB]
+		025e 1065  NVMe DC SSD U.2-SFF 15mm [D7-P7510] [7.68TB]
+		025e 1069  NVMe DC SSD E1.S 9.5mm [D7-P7510] [7.68TB]
+		025e 1085  NVMe DC SSD U.2-SFF 15mm [D7-P7510] [15.36TB]
+		025e 1089  NVMe DC SSD E1.S 9.5mm [D7-P7510] [15.36TB]
 		108e 48a0  NVMe DC SSD U.2-SFF 15mm 3.84TB [D7-PS1010 Custom]
 		108e 48a1  NVMe DC SSD U.2-SFF 15mm 7.68TB [D7-PS1010 Custom]
 		108e 48a2  NVMe DC SSD U.2-SFF 15mm 15.36TB [D7-PS1010 Custom]
