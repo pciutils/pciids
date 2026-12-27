@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.25
-#	Date:    2026-12-25 03:15:02
+#	Version: 2026.12.27
+#	Date:    2026-12-27 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -30457,6 +30457,9 @@
 	1112  metaScale SmartNIC Virtual Function
 	1151  metaVisor DPU Physical Function
 	1152  metaVisor DPU Virtual Function
+	3011  YSA-200 Physical Network Controller
+	3012  YSA-200 Virtual Network Controller
+	301a  YSA-200 Gen 6 PCIe Switch
 1f6c  CIX Technology Group Co., Ltd.
 	0001  CIX P1 CD8180 PCI Express Root Port
 1f73  Shenzhen Quanxing Tech Co., Ltd.
