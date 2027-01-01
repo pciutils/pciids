@@ -1,8 +1,8 @@
 #
 #	List of PCI IDs
 #
-#	Version: 2026.12.27
-#	Date:    2026-12-27 03:15:02
+#	Version: 2027.01.01
+#	Date:    2027-01-01 03:15:02
 #
 #	Maintained by Albert Pool, Martin Mares, and other volunteers from
 #	the PCI ID Project at https://pci-ids.ucw.cz/.
@@ -7639,6 +7639,7 @@
 	9460  SLC90E66 [Victory66] ISA
 	9462  SLC90E66 [Victory66] USB
 	9463  SLC90E66 [Victory66] ACPI
+	a048  PCI11414 1-Lane 1-Port PCIe Gen 4 x1 (8 GT/s) Switch + 802.3bz Ethernet Controller + USB 3.2 Gen 2 XHCI controller
 	e420  LAN9420/LAN9420i
 1056  ICL
 # Motorola made a mistake and used 1507 instead of 1057 in some chips. Please look at the 1507 entry as well when updating this.
@@ -13319,6 +13320,7 @@
 	1c61  GP106BM [GeForce GTX 1050 Ti Mobile]
 	1c62  GP106BM [GeForce GTX 1050 Mobile]
 	1c70  GP106GL
+	1c75  GP106
 	1c81  GP107 [GeForce GTX 1050]
 	1c82  GP107 [GeForce GTX 1050 Ti]
 		1043 8613  PH-GTX1050TI-4G
@@ -16479,6 +16481,7 @@
 		1179 0001  XG5 NVMe SSD Controller
 	0119  XD5 NVMe SSD Controller
 	011a  XG6 NVMe SSD Controller
+	0220  TC956x 2-Lane 2-Port PCIe Gen 3 x1 (8 GT/s) Switch + 802.3an Ethernet Controllers
 	0404  DVD Decoder card
 	0406  Tecra Video Capture device
 	0407  DVD Decoder card (Version 2)
@@ -24560,6 +24563,7 @@
 	2020  XCode II Series
 	2100  XCode 2100 Series
 		1043 48c9  My Cinema PE6200 Analoog
+	3000  XCode 3100 Series
 1749  RLX Technologies
 174b  PC Partner Limited / Sapphire Technology
 174d  WellX Telecom SA
@@ -26042,6 +26046,7 @@
 	5033  PS5033-E33T PCIe4 NVMe Controller
 	5037  PS5037-E37T PCIe5 NVMe Controller (DRAM-less)
 	5302  PS5302-X2 PCIe5 NVMe Controller
+	5963  PS5963 PCIe to UFS Bridge
 1989  Montilio Inc.
 	0001  RapidFile Bridge
 	8001  RapidFile
@@ -26714,6 +26719,7 @@
 	2423  ASM4242 PCIe Switch Downstream Port
 	2425  ASM4242 USB 4 / Thunderbolt 3 Host Router
 	2426  ASM4242 USB 3.2 xHCI Controller
+	2461  ASM2464PDX USB4 Device Controller 40G
 	2463  ASM2464PD USB4 Device Controller 40G
 	2806  ASM2806 4-Port PCIe x2 Gen3 Packet Switch
 	2812  ASM2812 6-Port PCIe x4 Gen3 Packet Switch
@@ -28453,13 +28459,17 @@
 	0016  N-16
 	0020  EN-20 BGA NVMe SSD (DRAM-less)
 	0030  N-30m2 NVMe SSD
+	0032  N-32m2 NVMe SSD
 	0036  N-36m2 NVMe SSD
 	1200  D1200 NVMe SSD
 	3000  N3000 NVMe SSD
 	3002  N3002 NVMe SSD
 	3602  N3602 NVMe SSD
 	4131  A1x NVMe SSD Series
+	4132  A2x NVMe SSD Series
+	4200  N4200 NVMe SSD
 	4432  D2x NVMe SSD Series
+	4e37  N7xxx NVMe SSD Series (DRAM-less)
 	5200  N5200 NVMe SSD
 1dd5  Manli Technology Group Limited
 1dd8  AMD Pensando Systems
@@ -28754,6 +28764,11 @@
 		1dee 0011  NVMe SSD SP406 1.92T 2.5" U.2
 		1dee 0012  NVMe SSD SP406 3.84T 2.5" U.2
 		1dee 0013  NVMe SSD SP406 7.68T 2.5" U.2
+	5011  BIWIN E1.S NVMe SSD SP5011
+		1dee 0101  E1.S NVMe SSD SP5011 960GB
+		1dee 0102  E1.S NVMe SSD SP5011 1.92TB
+		1dee 0103  E1.S NVMe SSD SP5011 3.84TB
+		1dee 0104  E1.S NVMe SSD SP5011 7.68TB
 	5016  BIWIN NVMe SSD SP509/SP519
 	5161  BIWIN NVMe SSD SP506/SP516
 		1dee 0001  NVMe SSD SP516 1.6T 2.5" U.2
@@ -29566,6 +29581,7 @@
 		1e95 0001  M.2 2280 960 GB
 		1e95 0002  M.2 2280 1,920 GB
 		1e95 0003  M.2 2280 3,840 GB
+	1016  PQ2 Series NVMe SSD M.2 (DRAM-less)
 	3500  CA5-8D256 NVMe SSD M.2
 	35f1  PLEXTOR M9PGN Plus NVMe SSD M.2
 	9100  CL1-3D256-Q11 NVMe SSD M.2
@@ -30437,6 +30453,20 @@
 	1020  Mango NetworkBoost - TCP
 	1022  Mango StorageBoost - NTI
 	1023  Mango StorageBoost - NTT
+1f53  Shenzhen Yunbao Microsystems Co., Ltd.
+	1b20  JM600 RDMA Ethernet Network Controller
+	1b21  JM600 RDMA Ethernet Network Controller Virtual Function
+	1b60  JM608 PCIe switch
+	1c10  JM800 DPU NVMe Controller
+	1c11  JM800 DPU NVMe Controller Virtual Function
+	1c20  JM800 DPU Ethernet Network Controller
+	1c21  JM800 DPU Ethernet Network Controller Virtual Function
+	1c30  JM800 DPU PCIe Bridge of UP Stream port
+	1c31  JM800 DPU PCIe Bridge of Down Stream Port
+	3b20  JM800 RNIC RDMA Ethernet Network Controller
+	3b21  JM800 RNIC RDMA Ethernet Network Controller Virtual Function
+	3c20  JM800 DPU PCCU Ethernet Network Controller
+	3c21  JM800 DPU PCCU Ethernet Network Controller Virtual Function
 1f56  SAPEON Inc.
 1f60  Accelecom
 	0001  XELE-NIC 25K5
@@ -30851,6 +30881,15 @@
 	8201  CeaCent CS215X 12G SAS RAID controller
 		2044 2150  CeaCent CS2150-8i
 		2044 2151  CeaCent CS2150-16i
+	9000  KINSHAWAY KSW9000 12G SAS RAID controller
+		2044 9002  KINSHAWAY KSW9002m
+		2044 9008  KINSHAWAY KSW9008I
+		2044 9016  KINSHAWAY KSW9016i
+		2044 9018  KINSHAWAY KSW9016e
+		2044 9508  KINSHAWAY KSW9508i
+	9100  KINSHAWAY KSW9100 12G SAS RAID controller
+		2044 9108  KINSHAWAY KSW9108i
+		2044 9116  KINSHAWAY KSW9116i
 2046  GXMICRO Technology (Shanghai) Co., Ltd.
 2048  Beijing SpaceControl Technology Co.Ltd
 2052  Frontgrade Gaisler AB
@@ -30990,6 +31029,7 @@
 	1009  TCUX Family - TCUX-1 Virtual Function
 	100a  TCUX Family - TCUX-1 PCIe Switch
 209f  Mobilint, Inc.
+	0000  MLA100 PCIe AI Accelerator Card
 20a1  Etched, Inc.
 	0001  Sohu
 20a6  XCENA, Inc.
@@ -31134,6 +31174,8 @@
 	4134  S1105AS-A00CHT
 	5152  S1205CQ-A00CHT
 	6171  S1405WQ
+# Vendor ID 216b assigned by PCI-SIG to Ramona Optics Inc. See https://pcisig.com/membership/member-companies
+216b  Ramona Optics Inc.
 216d  Activara Technology Pte. Ltd.
 	3231  MR50104 MacRitchie PCIe Gen5 Switch
 # Baovix Technology Co., Ltd vendor ID=2178
@@ -33914,6 +33956,8 @@
 	1240  82752 (752) AGP Graphics Accelerator
 	1248  Ethernet Controller E835-CC for backplane
 	1249  Ethernet Controller E835-CC for QSFP
+		4c52 1080  LRES1080PF-2QSFP56 Dual-Port 100G Ethernet network Adapter
+		4c52 4080  LRES4080PF-2QSFP56 Dual-port 100Gb Ethernet Server Adapter for OCP
 		8086 0001  Ethernet Network Adapter E835-C-Q2
 		8086 0002  Ethernet Network Adapter E835-C-Q2 for OCP 3.0
 		8086 0003  Ethernet Network Adapter E835-CC-Q1
@@ -33925,6 +33969,8 @@
 		8086 0009  Ethernet Network Adapter E835-C-Q2
 		8086 000a  Ethernet Network Adapter E835-C-Q2
 	124a  Ethernet Controller E835-CC for SFP
+		4c52 1080  LRES1080PF-4SFP28 Quad-Port 25G Ethernet network Adapter
+		4c52 4080  LRES4080PF-4SFP28 Quad-port 25Gb Ethernet Server Adapter for OCP
 		8086 0001  Ethernet Network Adapter E835-XXV-2 for OCP 3.0
 		8086 0002  Ethernet Network Adapter E835-XXV-4
 		8086 0003  Ethernet Network Adapter E835-XXV-2
@@ -33951,6 +33997,8 @@
 	1265  Ethernet Controller E835-L for backplane
 	1266  Ethernet Controller E835-L for QSFP
 	1267  Ethernet Controller E835-L for SFP
+		4c52 1080  LRES1080PF-2SFP28 Dual-Port 25G Ethernet network Adapter
+		4c52 4080  LRES4080PF-2QSFP56 Dual-port 25Gb Ethernet Server Adapter for OCP
 	128c  60Cx8980 Series QAT
 	128d  60Cx8980 Series QAT – Virtual Function
 	12d1  Ethernet Controller E830-CC for backplane
